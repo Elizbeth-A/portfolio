@@ -1,0 +1,724 @@
+{
+  "site": {
+    "name": "Elizbeth Alfonzo",
+    "email": "elizbethalfonzo@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/elizbethalfonzo/",
+    "photo": "assets/img/elizbeth.webp",
+    "cv": "assets/cv/CV_Elizbeth_Alfonzo.pdf",
+    "location": {
+      "es": "Buenos Aires, Argentina",
+      "en": "Buenos Aires, Argentina"
+    },
+    "role": {
+      "es": "Lead Project Manager · Proyectos digitales · Marketing & IA",
+      "en": "Lead Project Manager · Digital projects · Marketing & AI"
+    },
+    "availability": {
+      "es": "Disponible para nuevos desafíos",
+      "en": "Open to new challenges"
+    },
+    "contact_bg": "assets/img/contact-bg.webp"
+  },
+  "about": {
+    "lead": {
+      "es": "Soy Project Manager y estratega de marketing digital, con formación en Ingeniería de Sistemas y más de 8 años liderando proyectos digitales para marcas internacionales.",
+      "en": "I'm a Project Manager and digital marketing strategist with a Systems Engineering background and 8+ years leading digital projects for international brands."
+    },
+    "paragraphs": [
+      {
+        "es": "Coordino equipos multidisciplinarios —diseño, desarrollo, QA y analítica— y stakeholders de cliente para entregar webs, e-commerce, apps, campañas y experiencias de Realidad Virtual, de la definición de requerimientos al lanzamiento.",
+        "en": "I coordinate multidisciplinary teams —design, development, QA and analytics— and client stakeholders to deliver websites, e-commerce, apps, campaigns and Virtual Reality experiences, from requirements to launch."
+      },
+      {
+        "es": "Combino entendimiento técnico con una visión de negocio orientada a KPIs y rentabilidad, e integro metodologías ágiles e Inteligencia Artificial Generativa para trabajar mejor y más rápido.",
+        "en": "I combine technical understanding with a business view focused on KPIs and profitability, and I bring agile methods and Generative AI into the workflow to deliver better and faster."
+      }
+    ]
+  },
+  "stats": [
+    {
+      "value": "8+",
+      "label": {
+        "es": "años de experiencia",
+        "en": "years of experience"
+      }
+    },
+    {
+      "value": "30+",
+      "label": {
+        "es": "proyectos supervisados en simultáneo",
+        "en": "projects overseen at once"
+      }
+    },
+    {
+      "value": "40% → 5%",
+      "label": {
+        "es": "reducción de desvíos de proyecto",
+        "en": "project deviation reduced"
+      }
+    },
+    {
+      "value": "6 → 9",
+      "label": {
+        "es": "satisfacción de clientes",
+        "en": "client satisfaction score"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "company": "Agencia DOMO",
+      "role": {
+        "es": "Lead Project Manager",
+        "en": "Lead Project Manager"
+      },
+      "period": "02/2024 — Hoy",
+      "location": "Buenos Aires",
+      "bullets": [
+        {
+          "es": "Lidero el delivery end-to-end de más de 10 proyectos digitales en paralelo y más de 30 en supervisión: webs, plataformas, apps, e-commerce, e-learning y campañas.",
+          "en": "I lead end-to-end delivery of 10+ digital projects in parallel and oversee 30+: websites, platforms, apps, e-commerce, e-learning and campaigns."
+        },
+        {
+          "es": "Coordino un equipo multidisciplinario de más de 20 personas (diseño, programación, QA y analítica de marketing).",
+          "en": "I coordinate a multidisciplinary team of 20+ people (design, development, QA and marketing analytics)."
+        },
+        {
+          "es": "Reduje los desvíos de proyecto del 40% al 5% con mejoras de procesos, estimación y control de horas, documentación estandarizada, reportes ejecutivos e integración de GenAI.",
+          "en": "Cut project deviations from 40% to 5% through process improvements, hour estimation and tracking, standardized documentation, executive reporting and GenAI integration."
+        },
+        {
+          "es": "Elevé la satisfacción de clientes de 6 a 9 puntos, impulsando la fidelización.",
+          "en": "Raised client satisfaction from 6 to 9 points, driving retention."
+        }
+      ]
+    },
+    {
+      "company": "Agencia DOMO",
+      "role": {
+        "es": "Project Manager",
+        "en": "Project Manager"
+      },
+      "period": "01/2023 — 01/2024",
+      "location": "Buenos Aires",
+      "bullets": [
+        {
+          "es": "Gestioné proyectos digitales para cuentas clave (AstraZeneca Latam, GSK, Central Puerto, Cloudhesive y otras), liderando equipos de marketing, diseño y programación con cumplimiento de cronogramas y alcance.",
+          "en": "Managed digital projects for key accounts (AstraZeneca Latam, GSK, Central Puerto, Cloudhesive and others), leading marketing, design and development teams on time and on scope."
+        }
+      ]
+    },
+    {
+      "company": "Agencia DOMO",
+      "role": {
+        "es": "Digital Marketing Analyst",
+        "en": "Digital Marketing Analyst"
+      },
+      "period": "03/2022 — 12/2022",
+      "location": "Buenos Aires",
+      "bullets": [
+        {
+          "es": "Generé y presenté informes ejecutivos y reportes de métricas para marcas de múltiples países.",
+          "en": "Produced and presented executive and metrics reports for brands across multiple countries."
+        },
+        {
+          "es": "Implementé medición y analítica (GTM, GA4, SQL), conectando el comportamiento de usuario con métricas de negocio para optimizar el embudo de conversión.",
+          "en": "Implemented measurement and analytics (GTM, GA4, SQL), linking user behavior to business metrics to optimize the conversion funnel."
+        }
+      ]
+    },
+    {
+      "company": "Agencia Shake Again",
+      "role": {
+        "es": "Digital Content Specialist",
+        "en": "Digital Content Specialist"
+      },
+      "period": "03/2021 — 03/2022",
+      "location": "Buenos Aires",
+      "bullets": [
+        {
+          "es": "Definí estrategias de contenido y comunicación digital para marcas de alto volumen como Fiserv, La Anónima y Casa del Audio, con reportes de análisis y mejora.",
+          "en": "Defined content and digital communication strategies for high-volume brands such as Fiserv, La Anónima and Casa del Audio, with analysis and improvement reports."
+        }
+      ]
+    },
+    {
+      "company": "Agencia Tormenta",
+      "role": {
+        "es": "Project Manager",
+        "en": "Project Manager"
+      },
+      "period": "12/2019 — 03/2021",
+      "location": "Buenos Aires",
+      "bullets": [
+        {
+          "es": "Gestioné proyectos digitales end-to-end (webs, e-commerce, contenido y ads B2B/B2C), articulando diseño, programación y marketing con reportes y mejora continua.",
+          "en": "Managed end-to-end digital projects (websites, e-commerce, content and B2B/B2C ads), aligning design, development and marketing with reporting and continuous improvement."
+        }
+      ]
+    },
+    {
+      "company": "Allinbus",
+      "role": {
+        "es": "Coordinadora de Marketing Growth",
+        "en": "Marketing Growth Coordinator"
+      },
+      "period": "06/2018 — 11/2019",
+      "location": "Lima, Perú",
+      "bullets": [
+        {
+          "es": "Lideré la transformación digital: canal e-commerce, customer journey y estrategia omnicanal a escala nacional.",
+          "en": "Led the digital transformation: e-commerce channel, customer journey and nationwide omnichannel strategy."
+        },
+        {
+          "es": "Coordiné contenido, activaciones BTL y el refresh 360° de la identidad visual en múltiples sedes.",
+          "en": "Coordinated content, BTL activations and a 360° visual identity refresh across multiple branches."
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": {
+        "es": "Gestión ágil y negocio",
+        "en": "Agile & business management"
+      },
+      "items": "Scrum, Kanban, Gestión de stakeholders, Control presupuestario, Alcance y cronogramas, Jira, Asana, Trello, Active Collab, Clockify, Google Workspace, Microsoft 365"
+    },
+    {
+      "name": {
+        "es": "Analítica digital",
+        "en": "Digital analytics"
+      },
+      "items": "GA4, Google Tag Manager, SQL, Infobip, Metricool, Definición de KPIs, Optimización de conversión, Canva, CapCut"
+    },
+    {
+      "name": {
+        "es": "IA aplicada",
+        "en": "Applied AI"
+      },
+      "items": "GenAI para procesos, Prompt engineering, ChatGPT, Claude, Gemini"
+    },
+    {
+      "name": {
+        "es": "Base técnica",
+        "en": "Technical foundation"
+      },
+      "items": "Ingeniería de Sistemas, HTML, JavaScript, UML"
+    }
+  ],
+  "projects": [
+    {
+      "client": "AstraZeneca",
+      "title": {
+        "es": "Ecosistema digital para pacientes y profesionales de la salud",
+        "en": "Digital ecosystem for patients and healthcare professionals"
+      },
+      "year": "2022–2026",
+      "region": {
+        "es": "México, CAMCAR, Cono Sur y Andino",
+        "en": "Mexico, CAMCAR, Southern Cone & Andean region"
+      },
+      "category": "pharma",
+      "type": {
+        "es": "Sitios web · Web apps · E-learning",
+        "en": "Websites · Web apps · E-learning"
+      },
+      "color": "#3C1053",
+      "cover": "assets/img/projects/astrazeneca-cover.webp",
+      "link": "",
+      "featured": false,
+      "summary": {
+        "es": "Proyectos digitales para AstraZeneca en México, Centroamérica y el Caribe (CAMCAR), Cono Sur y la región Andina: sitios de campañas y programas para pacientes, sitios para profesionales de la salud, web apps de dosificación y cursos de e-learning para especialistas. Por confidencialidad, no se muestran piezas ni sitios específicos.",
+        "en": "Digital projects for AstraZeneca across Mexico, Central America & the Caribbean (CAMCAR), the Southern Cone and the Andean region: campaign and program websites for patients, sites for healthcare professionals, dosing web apps and e-learning courses for specialists. For confidentiality, specific assets and websites are not shown."
+      },
+      "scope": [
+        {
+          "es": "Sitios web de campañas para pacientes",
+          "en": "Patient campaign websites"
+        },
+        {
+          "es": "Sitios de programas de pacientes",
+          "en": "Patient program websites"
+        },
+        {
+          "es": "Sitio web para profesionales de la salud (HCPs)",
+          "en": "Website for healthcare professionals (HCPs)"
+        },
+        {
+          "es": "Sitios de campañas para especialistas de la salud",
+          "en": "Campaign websites for healthcare specialists"
+        },
+        {
+          "es": "Cursos para plataforma e-learning de especialistas de la salud",
+          "en": "Courses for a healthcare specialists' e-learning platform"
+        },
+        {
+          "es": "Web apps de dosificación",
+          "en": "Dosing web apps"
+        }
+      ],
+      "contribution": {
+        "es": "Gestioné los proyectos de punta a punta para varias filiales regionales, coordinando diseño, desarrollo, contenido y medición con los equipos de marketing y las áreas médicas de cada país, incluidos sus circuitos de aprobación.",
+        "en": "I managed the projects end to end for several regional affiliates, coordinating design, development, content and measurement with each country's marketing and medical teams, including their approval workflows."
+      },
+      "results": [
+        {
+          "es": "+30 proyectos de desarrollo web",
+          "en": "30+ web development projects"
+        },
+        {
+          "es": "10 cursos e-learning",
+          "en": "10 e-learning courses"
+        },
+        {
+          "es": "+8 web apps de dosificación",
+          "en": "8+ dosing web apps"
+        },
+        {
+          "es": "4 regiones: México, CAMCAR, Cono Sur y Andino",
+          "en": "4 regions: Mexico, CAMCAR, Southern Cone and Andean"
+        },
+        {
+          "es": "Ponente en la conferencia de Marketing Omnicanal para AstraZeneca Cono Sur (2022)",
+          "en": "Speaker at AstraZeneca Southern Cone's Omnichannel Marketing conference (2022)"
+        }
+      ],
+      "gallery": [],
+      "post": ""
+    },
+    {
+      "client": "GSK",
+      "title": {
+        "es": "Simulación de Realidad Virtual para médicos",
+        "en": "Virtual Reality simulation for physicians"
+      },
+      "year": "2026",
+      "region": {
+        "es": "Cono Sur",
+        "en": "Southern Cone"
+      },
+      "category": "pharma",
+      "type": {
+        "es": "Realidad Virtual · Oculus",
+        "en": "Virtual Reality · Oculus"
+      },
+      "color": "#E4572E",
+      "cover": "assets/img/projects/gsk-cover.webp",
+      "link": "",
+      "featured": true,
+      "summary": {
+        "es": "Simulación inmersiva para médicos especialistas del área respiratoria: el médico diagnostica y prescribe de forma simulada a pacientes virtuales con asma y EPOC, en dispositivos Oculus. Fue presentada en el evento de GSK Cono Sur.",
+        "en": "Immersive simulation for respiratory specialists: physicians diagnose and prescribe for virtual patients with asthma and COPD on Oculus headsets. It was showcased at GSK's Southern Cone event."
+      },
+      "scope": [
+        {
+          "es": "Relevamiento de requerimientos técnicos",
+          "en": "Technical requirements gathering"
+        },
+        {
+          "es": "Diseño de la experiencia y de los casos clínicos (asma y EPOC)",
+          "en": "Experience and clinical case design (asthma and COPD)"
+        },
+        {
+          "es": "Programación de la simulación",
+          "en": "Simulation development"
+        },
+        {
+          "es": "Exportación e instalación en dispositivos Oculus",
+          "en": "Build export and installation on Oculus devices"
+        }
+      ],
+      "contribution": {
+        "es": "Lideré el proyecto desde la etapa de requerimientos hasta la instalación en los dispositivos, coordinando al equipo de diseño y desarrollo 3D con los stakeholders médicos y de marketing de GSK.",
+        "en": "I led the project from requirements to on-device installation, coordinating the design and 3D development team with GSK's medical and marketing stakeholders."
+      },
+      "results": [
+        {
+          "es": "Casos clínicos de asma y EPOC",
+          "en": "Asthma and COPD clinical cases"
+        },
+        {
+          "es": "Dirigida a especialistas del área respiratoria",
+          "en": "Built for respiratory specialists"
+        },
+        {
+          "es": "Presentada en el evento de GSK Cono Sur",
+          "en": "Showcased at GSK's Southern Cone event"
+        }
+      ],
+      "gallery": [],
+      "post": "https://lnkd.in/p/dvGH_QSp"
+    },
+    {
+      "client": "Cirugía JF",
+      "title": {
+        "es": "Rebranding y e-commerce por su 50 aniversario",
+        "en": "50th anniversary rebrand and e-commerce"
+      },
+      "year": "2025",
+      "region": {
+        "es": "Argentina",
+        "en": "Argentina"
+      },
+      "category": "ecommerce",
+      "type": {
+        "es": "Rebranding · E-commerce",
+        "en": "Rebranding · E-commerce"
+      },
+      "color": "#1F6F8B",
+      "cover": "assets/img/projects/cirugiajf-cover.webp",
+      "link": "https://www.cjf.ar/",
+      "featured": false,
+      "summary": {
+        "es": "Renovación de la marca y rediseño de la tienda online de Cirugía JF en el marco de sus 50 años.",
+        "en": "Brand refresh and online store redesign for Cirugía JF to mark its 50th anniversary."
+      },
+      "scope": [
+        {
+          "es": "Rebranding de marca",
+          "en": "Brand refresh"
+        },
+        {
+          "es": "Rediseño del e-commerce",
+          "en": "E-commerce redesign"
+        }
+      ],
+      "contribution": {
+        "es": "Coordiné a los equipos de branding, diseño y desarrollo con los stakeholders de la marca para llegar al lanzamiento del aniversario.",
+        "en": "I coordinated branding, design and development teams with the brand's stakeholders to launch in time for the anniversary."
+      },
+      "results": [],
+      "gallery": [
+        {
+          "image": "assets/img/projects/cirugiajf-sitio.webp",
+          "caption": {
+            "es": "Sitio completo · desplázate para verlo",
+            "en": "Full website · scroll to view"
+          },
+          "tall": true
+        }
+      ],
+      "post": ""
+    },
+    {
+      "client": "UIA · Ruta Verde",
+      "title": {
+        "es": "Rediseño del sitio y del flujo de registro de Ruta Verde",
+        "en": "Ruta Verde website and sign-up flow redesign"
+      },
+      "year": "2024",
+      "region": {
+        "es": "Argentina",
+        "en": "Argentina"
+      },
+      "category": "corporate",
+      "type": {
+        "es": "Rediseño web · Flujo de registro",
+        "en": "Website redesign · Sign-up flow"
+      },
+      "color": "#2E7D4F",
+      "cover": "assets/img/projects/rutaverde-cover.webp",
+      "link": "https://rutaverde.uia.org.ar/",
+      "featured": false,
+      "summary": {
+        "es": "Rediseño del sitio y del flujo de registro del programa Ruta Verde de la Unión Industrial Argentina (UIA), parte de su plataforma Ruta X, que ayuda a las pymes a diagnosticar e implementar procesos productivos sustentables.",
+        "en": "Redesign of the website and sign-up flow for Ruta Verde, a program of the Argentine Industrial Union (UIA) within its Ruta X platform that helps SMEs assess and implement sustainable production processes."
+      },
+      "scope": [
+        {
+          "es": "Rediseño del sitio web",
+          "en": "Website redesign"
+        },
+        {
+          "es": "Rediseño del flujo de registro",
+          "en": "Sign-up flow redesign"
+        },
+        {
+          "es": "Desarrollo y publicación",
+          "en": "Development and launch"
+        }
+      ],
+      "contribution": {
+        "es": "Gestioné el proyecto coordinando diseño UX/UI y desarrollo con el equipo de la UIA, desde el relevamiento hasta la publicación.",
+        "en": "I managed the project, coordinating UX/UI design and development with the UIA team, from discovery to launch."
+      },
+      "results": [],
+      "gallery": [
+        {
+          "image": "assets/img/projects/rutaverde-mockup.webp",
+          "caption": {
+            "es": "Home del sitio",
+            "en": "Website home"
+          },
+          "tall": false
+        },
+        {
+          "image": "assets/img/projects/rutaverde-sitio.webp",
+          "caption": {
+            "es": "Sitio completo · desplázate para verlo",
+            "en": "Full website · scroll to view"
+          },
+          "tall": true
+        }
+      ],
+      "post": ""
+    },
+    {
+      "client": "Clafil",
+      "title": {
+        "es": "Rediseño de e-commerce y SEO",
+        "en": "E-commerce redesign and SEO"
+      },
+      "year": "2024",
+      "region": {
+        "es": "Argentina",
+        "en": "Argentina"
+      },
+      "category": "ecommerce",
+      "type": {
+        "es": "E-commerce · SEO",
+        "en": "E-commerce · SEO"
+      },
+      "color": "#C9862B",
+      "cover": "assets/img/projects/clafil-cover.webp",
+      "link": "https://clafil.com.ar/es/",
+      "featured": false,
+      "summary": {
+        "es": "Rediseño de la tienda online de Clafil junto con una estrategia de posicionamiento orgánico (SEO).",
+        "en": "Redesign of Clafil's online store together with an organic search (SEO) strategy."
+      },
+      "scope": [
+        {
+          "es": "Rediseño del e-commerce",
+          "en": "E-commerce redesign"
+        },
+        {
+          "es": "Optimización SEO",
+          "en": "SEO optimization"
+        }
+      ],
+      "contribution": {
+        "es": "Coordiné diseño, desarrollo y SEO con los stakeholders de Clafil, desde la planificación hasta el lanzamiento.",
+        "en": "I coordinated design, development and SEO with Clafil's stakeholders, from planning to launch."
+      },
+      "results": [],
+      "gallery": [
+        {
+          "image": "assets/img/projects/clafil-sitio.webp",
+          "caption": {
+            "es": "Sitio completo · desplázate para verlo",
+            "en": "Full website · scroll to view"
+          },
+          "tall": true
+        }
+      ],
+      "post": ""
+    },
+    {
+      "client": "Allinbus",
+      "title": {
+        "es": "Transformación digital y e-commerce",
+        "en": "Digital transformation and e-commerce"
+      },
+      "year": "2018–2019",
+      "region": {
+        "es": "Perú",
+        "en": "Peru"
+      },
+      "category": "ecommerce",
+      "type": {
+        "es": "E-commerce · Omnicanalidad · Marca",
+        "en": "E-commerce · Omnichannel · Brand"
+      },
+      "color": "#B8322C",
+      "cover": "assets/img/projects/allinbus-cover.webp",
+      "link": "https://www.allinbus.pe/",
+      "featured": false,
+      "summary": {
+        "es": "Como Coordinadora de Marketing Growth en Allinbus, empresa peruana de transporte en bus, lideré el despliegue del canal de venta online y la estrategia omnicanal a escala nacional.",
+        "en": "As Marketing Growth Coordinator at Allinbus, a Peruvian bus company, I led the rollout of the online sales channel and a nationwide omnichannel strategy."
+      },
+      "scope": [
+        {
+          "es": "Despliegue end-to-end del canal e-commerce",
+          "en": "End-to-end e-commerce channel rollout"
+        },
+        {
+          "es": "Customer journey y estrategia omnicanal online/offline",
+          "en": "Customer journey and online/offline omnichannel strategy"
+        },
+        {
+          "es": "Activaciones BTL y refresh 360° de la identidad visual",
+          "en": "BTL activations and 360° visual identity refresh"
+        }
+      ],
+      "contribution": {
+        "es": "Rol in-house: estandaricé procesos y puntos de contacto comerciales en múltiples sedes.",
+        "en": "In-house role: I standardized processes and commercial touchpoints across multiple branches."
+      },
+      "results": [
+        {
+          "es": "+83% de comunidad digital",
+          "en": "+83% digital community"
+        },
+        {
+          "es": "+80% de sucursales",
+          "en": "+80% branches"
+        },
+        {
+          "es": "+109% de flota",
+          "en": "+109% fleet"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "assets/img/projects/allinbus-logo-2019.webp",
+          "caption": {
+            "es": "Identidad visual 2019",
+            "en": "2019 visual identity"
+          },
+          "tall": false
+        },
+        {
+          "image": "assets/img/projects/allinbus-flota-2019.webp",
+          "caption": {
+            "es": "Flota y servicio a bordo, 2019",
+            "en": "Fleet and on-board service, 2019"
+          },
+          "tall": false
+        },
+        {
+          "image": "assets/img/projects/allinbus-sitio-actual.webp",
+          "caption": {
+            "es": "Sitio actual de Allinbus (posterior al proyecto) · desplázate",
+            "en": "Current Allinbus website (after the project) · scroll"
+          },
+          "tall": true
+        }
+      ],
+      "link_note": {
+        "es": "El sitio actual es posterior a mi gestión.",
+        "en": "The current site was built after my tenure."
+      },
+      "post": ""
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CPMAI",
+      "issuer": "Project Management Institute",
+      "year": "2025"
+    },
+    {
+      "name": "Business Continuity",
+      "issuer": "Project Management Institute",
+      "year": "2026"
+    },
+    {
+      "name": "Practical Application of GenAI",
+      "issuer": "Project Management Institute",
+      "year": "2025"
+    },
+    {
+      "name": "Generative AI Overview for Project Managers",
+      "issuer": "Project Management Institute",
+      "year": "2025"
+    },
+    {
+      "name": "Foundations of Project Management",
+      "issuer": "Google",
+      "year": "2026"
+    },
+    {
+      "name": "IA y Productividad",
+      "issuer": "Google",
+      "year": "2024"
+    },
+    {
+      "name": "GenAI for Executives",
+      "issuer": "IBM",
+      "year": "2026"
+    },
+    {
+      "name": "Claude 101",
+      "issuer": "Anthropic Academy",
+      "year": "2026"
+    },
+    {
+      "name": "Plan de Marketing Digital con IA",
+      "issuer": "Platzi",
+      "year": "2025"
+    }
+  ],
+  "recognitions": [
+    {
+      "years": "2023 — 2026",
+      "text": {
+        "es": "Jurado de los Premios Mercurio · Asociación Argentina de Marketing",
+        "en": "Judge, Mercurio Awards · Argentine Marketing Association"
+      },
+      "links": [
+        {
+          "label": "2023",
+          "url": "https://lnkd.in/p/dFYNqg9t"
+        },
+        {
+          "label": "2024",
+          "url": "https://lnkd.in/p/d3iHJBpi"
+        },
+        {
+          "label": "2025",
+          "url": "https://lnkd.in/p/dPGHGKTU"
+        },
+        {
+          "label": "2026",
+          "url": "https://lnkd.in/p/dbkzKuUY"
+        }
+      ]
+    },
+    {
+      "years": "2022",
+      "text": {
+        "es": "Ponente en la conferencia de Marketing Omnicanal para AstraZeneca Cono Sur",
+        "en": "Speaker at the Omnichannel Marketing conference for AstraZeneca Southern Cone"
+      },
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://lnkd.in/p/d5ZgkbpG"
+        }
+      ]
+    },
+    {
+      "years": "2024",
+      "text": {
+        "es": "Equipo voluntario de producción · Media Party Buenos Aires",
+        "en": "Volunteer production team · Media Party Buenos Aires"
+      },
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://lnkd.in/p/dUCd_Nkt"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "years": "2012 — 2017",
+      "text": {
+        "es": "Ingeniería de Sistemas · Universidad de Oriente, Venezuela",
+        "en": "Systems Engineering · Universidad de Oriente, Venezuela"
+      }
+    }
+  ],
+  "languages": {
+    "es": "Español nativo · Inglés B2",
+    "en": "Spanish (native) · English (B2)"
+  },
+  "legal": {
+    "es": "Los proyectos de agencia se realizaron como parte de Agencia DOMO, con equipos multidisciplinarios. Las marcas y logotipos pertenecen a sus respectivos dueños y se muestran solo como referencia de trabajo.",
+    "en": "Agency projects were delivered as part of Agencia DOMO with multidisciplinary teams. Brands and logos belong to their respective owners and are shown for portfolio reference only."
+  }
+}

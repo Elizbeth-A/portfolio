@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elizbeth Alfonzo — Lead Project Manager</title>
+  <meta name="description" content="Elizbeth Alfonzo, Lead Project Manager y estratega de marketing digital. Proyectos digitales para marcas internacionales.">
+  <meta name="theme-color" content="#18181B">
+  <meta property="og:title" content="Elizbeth Alfonzo — Lead Project Manager">
+  <meta property="og:description" content="Project Manager y estratega de marketing digital. Proyectos digitales para marcas internacionales.">
+  <meta property="og:image" content="assets/img/elizbeth.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="topbar">
+    <a href="#top" class="mark" aria-label="Inicio">EA</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#work" data-i18n="nav_work">Trabajos</a>
+      <a href="#experience" data-i18n="nav_exp">Experiencia</a>
+      <a href="#contact" data-i18n="nav_contact">Contacto</a>
+    </nav>
+    <div class="controls">
+      <button class="lang" id="langBtn" type="button" aria-label="Cambiar idioma">
+        <span data-l="es">ES</span><span class="sep">/</span><span data-l="en">EN</span>
+      </button>
+      <button class="switch" id="lightBtn" type="button" role="switch" aria-checked="false" aria-label="Luz">
+        <span class="switch-plate"><span class="switch-toggle"></span></span>
+        <span class="switch-label" id="lightLabel">OFF</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-photo"><img id="photo" alt="" width="640" height="640"></div>
+      <div class="hero-text">
+        <h1 id="name"></h1>
+        <p class="role" id="role"></p>
+        <p class="meta"><span class="dot" aria-hidden="true"></span><span id="availability"></span> · <span id="location"></span></p>
+        <ul class="links" id="links"></ul>
+      </div>
+    </section>
+
+    <section class="about">
+      <p class="lead" id="lead"></p>
+      <div id="aboutParas"></div>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#work" data-i18n="cta_work">Ver trabajos</a>
+        <a class="btn" id="ctaMail" data-i18n="cta_talk">Hablemos</a>
+      </div>
+    </section>
+
+    <section class="stats" id="stats" aria-label="Cifras"></section>
+
+    <section class="block" id="work">
+      <div class="block-head">
+        <span class="num">01</span>
+        <h2 data-i18n="h_work">Trabajos seleccionados</h2>
+      </div>
+      <div class="filters" id="filters" role="tablist"></div>
+      <div class="carousel">
+        <div class="track" id="track" tabindex="0" aria-roledescription="carrusel"></div>
+        <div class="carousel-ui">
+          <button class="arrow" id="prev" type="button" aria-label="Anterior">←</button>
+          <span class="counter" id="counter"></span>
+          <button class="arrow" id="next" type="button" aria-label="Siguiente">→</button>
+        </div>
+        <p class="hint" data-i18n="hint">Arrastrá o usá las flechas · Tocá una portada para ver el caso</p>
+      </div>
+      <article class="featured" id="featured"></article>
+    </section>
+
+    <section class="block" id="experience">
+      <div class="block-head">
+        <span class="num">02</span>
+        <h2 data-i18n="h_exp">Experiencia</h2>
+      </div>
+      <ol class="accordion" id="expList"></ol>
+    </section>
+
+    <section class="block" id="skills">
+      <div class="block-head">
+        <span class="num">03</span>
+        <h2 data-i18n="h_skills">Habilidades</h2>
+      </div>
+      <ol class="accordion" id="skillList"></ol>
+    </section>
+
+    <section class="block" id="credentials">
+      <div class="block-head">
+        <span class="num">04</span>
+        <h2 data-i18n="h_cred">Formación y reconocimientos</h2>
+      </div>
+      <div class="cred-grid">
+        <div>
+          <h3 data-i18n="h_recog">Reconocimientos</h3>
+          <ul class="plain" id="recogList"></ul>
+          <h3 data-i18n="h_edu">Educación</h3>
+          <ul class="plain" id="eduList"></ul>
+          <h3 data-i18n="h_lang">Idiomas</h3>
+          <p class="muted" id="languages"></p>
+        </div>
+        <div>
+          <h3 data-i18n="h_certs">Certificaciones</h3>
+          <ul class="certs" id="certList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow" data-i18n="contact_eyebrow">Contacto</p>
+      <h2 data-i18n="contact_title">¿Hacemos algo juntos?</h2>
+      <a class="mail" id="contactMail"></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="legal" id="legal"></p>
+    <div class="footer-row">
+      <span>© <span id="year"></span> <span id="footName"></span></span>
+      <a href="#top" data-i18n="back_top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="mTitle">
+    <button class="modal-close" id="mClose" type="button" aria-label="Cerrar">✕</button>
+    <div id="mBody"></div>
+  </dialog>
+
+  <script src="assets/js/app.js"></script>
+  <!-- Necesario para aceptar la invitación al panel de edición (/admin) -->
+  <script>
+    if (/(invite|recovery|confirmation)_token/.test(location.hash)) {
+      var s = document.createElement("script");
+      s.src = "https://identity.netlify.com/v1/netlify-identity-widget.js";
+      s.onload = function () {
+        window.netlifyIdentity.on("login", function () { location.href = "/admin/"; });
+      };
+      document.head.appendChild(s);
+    }
+  </script>
+</body>
+</html>
