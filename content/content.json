@@ -728,6 +728,67 @@
         "en": "The current site was built after my tenure."
       },
       "post": ""
+    },
+    {
+      "client": "Bucaya",
+      "title": {
+        "es": "Lanzamiento y gestión de la presencia digital de la marca",
+        "en": "Launch and management of the brand's digital presence"
+      },
+      "year": "2016–2017",
+      "region": {
+        "es": "Venezuela",
+        "en": "Venezuela"
+      },
+      "category": "corporate",
+      "mode": "inhouse",
+      "agency": "",
+      "type": {
+        "es": "Presencia digital · Ads · Redes sociales",
+        "en": "Digital presence · Ads · Social media"
+      },
+      "color": "#1F5FA8",
+      "cover": "assets/img/projects/bucaya-cover.webp",
+      "link": "https://bucaya.com/",
+      "featured": false,
+      "summary": {
+        "es": "Lanzamiento, optimización y mantenimiento de la presencia digital de Bucaya, plataforma venezolana de turismo con guía turística, alojamientos, restaurantes, transporte y actividades, junto con sus campañas de marketing en ads y los calendarios orgánicos de redes sociales.",
+        "en": "Launch, optimization and maintenance of the digital presence of Bucaya, a Venezuelan travel platform featuring a tourist guide, accommodation, restaurants, transport and activities, along with its ad campaigns and organic social media calendars."
+      },
+      "scope": [
+        {
+          "es": "Lanzamiento de la presencia digital de la marca",
+          "en": "Launch of the brand's digital presence"
+        },
+        {
+          "es": "Optimización y mantenimiento de los canales digitales",
+          "en": "Optimization and maintenance of digital channels"
+        },
+        {
+          "es": "Campañas de marketing en ads",
+          "en": "Ad marketing campaigns"
+        },
+        {
+          "es": "Calendarios orgánicos para redes sociales",
+          "en": "Organic social media calendars"
+        }
+      ],
+      "contribution": {
+        "es": "Rol in-house: lideré el lanzamiento de la presencia digital de la marca y su optimización continua, planificando las campañas de ads y los calendarios orgánicos de redes sociales.",
+        "en": "In-house role: I led the launch of the brand's digital presence and its ongoing optimization, planning ad campaigns and organic social media calendars."
+      },
+      "results": [],
+      "gallery": [
+        {
+          "image": "assets/img/projects/bucaya-sitio.webp",
+          "caption": {
+            "es": "Home del sitio",
+            "en": "Website home"
+          },
+          "tall": false
+        }
+      ],
+      "post": ""
     }
   ],
   "certifications": [
