@@ -220,6 +220,8 @@
         "en": "Mexico, CAMCAR, Southern Cone & Andean region"
       },
       "category": "pharma",
+      "mode": "agency",
+      "agency": "DOMO",
       "type": {
         "es": "Sitios web · Web apps · E-learning",
         "en": "Websites · Web apps · E-learning"
@@ -299,6 +301,8 @@
         "en": "Southern Cone"
       },
       "category": "pharma",
+      "mode": "agency",
+      "agency": "DOMO",
       "type": {
         "es": "Realidad Virtual · Oculus",
         "en": "Virtual Reality · Oculus"
@@ -362,6 +366,8 @@
         "en": "Argentina"
       },
       "category": "corporate",
+      "mode": "agency",
+      "agency": "DOMO",
       "type": {
         "es": "Diseño gráfico · Frontend · Soporte backend",
         "en": "Graphic design · Front-end · Back-end support"
@@ -417,6 +423,8 @@
         "en": "Argentina"
       },
       "category": "ecommerce",
+      "mode": "agency",
+      "agency": "DOMO",
       "type": {
         "es": "Rebranding · E-commerce",
         "en": "Rebranding · E-commerce"
@@ -468,6 +476,8 @@
         "en": "Argentina"
       },
       "category": "corporate",
+      "mode": "agency",
+      "agency": "DOMO",
       "type": {
         "es": "Rediseño web · Flujo de registro",
         "en": "Website redesign · Sign-up flow"
@@ -531,6 +541,8 @@
         "en": "Argentina"
       },
       "category": "ecommerce",
+      "mode": "agency",
+      "agency": "DOMO",
       "type": {
         "es": "E-commerce · SEO",
         "en": "E-commerce · SEO"
@@ -582,6 +594,8 @@
         "en": "Chile"
       },
       "category": "ecommerce",
+      "mode": "agency",
+      "agency": "Tormenta",
       "type": {
         "es": "E-commerce · Redes sociales · Ads",
         "en": "E-commerce · Social media · Ads"
@@ -637,6 +651,8 @@
         "en": "Peru"
       },
       "category": "ecommerce",
+      "mode": "inhouse",
+      "agency": "",
       "type": {
         "es": "E-commerce · Omnicanalidad · Marca",
         "en": "E-commerce · Omnichannel · Brand"

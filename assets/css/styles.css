@@ -211,7 +211,7 @@ h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: v
 .m-cover .cover-client { font-size: 52px; }
 .m-body { padding: 28px 32px 34px; }
 .m-body h2 { font-size: 34px; margin-bottom: 12px; }
-.m-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0 24px; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.m-meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 12px; margin: 18px 0 24px; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .m-meta dt { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; }
 .m-meta dd { margin: 2px 0 0; font-size: 14px; }
 .m-body p { color: var(--muted); }

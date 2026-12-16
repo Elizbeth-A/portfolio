@@ -15,6 +15,7 @@
       contact_eyebrow: "Contacto", contact_title: "¿Hacemos algo juntos?",
       back_top: "Volver arriba ↑",
       f_all: "Todos", f_pharma: "Pharma y salud", f_ecommerce: "E-commerce", f_corporate: "Corporativo",
+      mode: "Modalidad", mode_agency: "Agencia", mode_agency_named: "Agencia {a}", mode_independent: "Independiente", mode_inhouse: "In-house",
       featured: "Proyecto destacado", see_case: "Ver caso", visit: "Visitar sitio ↗",
       year: "Año", region: "Región", type: "Tipo",
       my_role: "Mi rol como Project Manager", scope: "Alcance", results: "Resultados",
@@ -31,6 +32,7 @@
       contact_eyebrow: "Contact", contact_title: "Shall we work together?",
       back_top: "Back to top ↑",
       f_all: "All", f_pharma: "Pharma & health", f_ecommerce: "E-commerce", f_corporate: "Corporate",
+      mode: "Engagement", mode_agency: "Agency", mode_agency_named: "{a} agency", mode_independent: "Independent", mode_inhouse: "In-house",
       featured: "Featured project", see_case: "View case", visit: "Visit site ↗",
       year: "Year", region: "Region", type: "Type",
       my_role: "My role as Project Manager", scope: "Scope", results: "Results",
@@ -63,6 +65,13 @@
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.content = on ? "#F4F1EC" : "#18181B";
     store.set("ea-theme", theme);
+  }
+
+  /* ---------- Work mode (Agencia · Independiente · In-house) ---------- */
+  function modeLabel(p) {
+    if (!p || !p.mode) return "";
+    if (p.mode === "agency" && p.agency) return u("mode_agency_named").replace("{a}", p.agency);
+    return u("mode_" + p.mode) || "";
   }
 
   /* ---------- Cover (image or generated) ---------- */
@@ -140,7 +149,7 @@
     track.innerHTML = visible.map(({ p, i }) => `
       <button class="card" type="button" data-i="${i}" aria-label="${esc(p.client)} — ${esc(t(p.title))}">
         ${coverHTML(p)}
-        <div class="card-caption"><strong>${esc(t(p.title))}</strong><span>${esc(p.client)} · ${esc(p.year)}</span></div>
+        <div class="card-caption"><strong>${esc(t(p.title))}</strong><span>${esc(p.client)} · ${esc(p.year)}${modeLabel(p) ? " · " + esc(modeLabel(p)) : ""}</span></div>
       </button>`).join("");
     track.scrollLeft = 0;
     track.querySelectorAll(".card").forEach((card) => card.addEventListener("click", (e) => {
@@ -282,6 +291,7 @@
           <div><dt>${u("year")}</dt><dd>${esc(p.year)}</dd></div>
           <div><dt>${u("region")}</dt><dd>${esc(t(p.region))}</dd></div>
           <div><dt>${u("type")}</dt><dd>${esc(t(p.type))}</dd></div>
+          ${modeLabel(p) ? `<div><dt>${u("mode")}</dt><dd>${esc(modeLabel(p))}</dd></div>` : ""}
         </dl>
         <h3>${u("my_role")}</h3>
         <p>${esc(t(p.contribution))}</p>
