@@ -606,34 +606,14 @@
   ],
   "certifications": [
     {
-      "name": "CPMAI",
-      "issuer": "Project Management Institute",
-      "year": "2025"
-    },
-    {
       "name": "Business Continuity",
       "issuer": "Project Management Institute",
       "year": "2026"
     },
     {
-      "name": "Practical Application of GenAI",
-      "issuer": "Project Management Institute",
-      "year": "2025"
-    },
-    {
-      "name": "Generative AI Overview for Project Managers",
-      "issuer": "Project Management Institute",
-      "year": "2025"
-    },
-    {
       "name": "Foundations of Project Management",
       "issuer": "Google",
       "year": "2026"
-    },
-    {
-      "name": "IA y Productividad",
-      "issuer": "Google",
-      "year": "2024"
     },
     {
       "name": "GenAI for Executives",
@@ -646,9 +626,29 @@
       "year": "2026"
     },
     {
+      "name": "CPMAI",
+      "issuer": "Project Management Institute",
+      "year": "2025"
+    },
+    {
+      "name": "Practical Application of GenAI",
+      "issuer": "Project Management Institute",
+      "year": "2025"
+    },
+    {
+      "name": "Generative AI Overview for Project Managers",
+      "issuer": "Project Management Institute",
+      "year": "2025"
+    },
+    {
       "name": "Plan de Marketing Digital con IA",
       "issuer": "Platzi",
       "year": "2025"
+    },
+    {
+      "name": "IA y Productividad",
+      "issuer": "Google",
+      "year": "2024"
     }
   ],
   "recognitions": [
@@ -678,19 +678,6 @@
       ]
     },
     {
-      "years": "2022",
-      "text": {
-        "es": "Ponente en la conferencia de Marketing Omnicanal para AstraZeneca Cono Sur",
-        "en": "Speaker at the Omnichannel Marketing conference for AstraZeneca Southern Cone"
-      },
-      "links": [
-        {
-          "label": "LinkedIn",
-          "url": "https://lnkd.in/p/d5ZgkbpG"
-        }
-      ]
-    },
-    {
       "years": "2024",
       "text": {
         "es": "Equipo voluntario de producción · Media Party Buenos Aires",
@@ -700,6 +687,19 @@
         {
           "label": "LinkedIn",
           "url": "https://lnkd.in/p/dUCd_Nkt"
+        }
+      ]
+    },
+    {
+      "years": "2022",
+      "text": {
+        "es": "Ponente en la conferencia de Marketing Omnicanal para AstraZeneca Cono Sur",
+        "en": "Speaker at the Omnichannel Marketing conference for AstraZeneca Southern Cone"
+      },
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://lnkd.in/p/d5ZgkbpG"
         }
       ]
     }
