@@ -351,6 +351,61 @@
       "post": "https://lnkd.in/p/dvGH_QSp"
     },
     {
+      "client": "Central Puerto",
+      "title": {
+        "es": "Diseño gráfico y actualización frontend del sitio web",
+        "en": "Graphic design and front-end update of the website"
+      },
+      "year": "2026",
+      "region": {
+        "es": "Argentina",
+        "en": "Argentina"
+      },
+      "category": "corporate",
+      "type": {
+        "es": "Diseño gráfico · Frontend · Soporte backend",
+        "en": "Graphic design · Front-end · Back-end support"
+      },
+      "color": "#0A1A4A",
+      "cover": "assets/img/projects/centralpuerto-cover.webp",
+      "link": "https://www.centralpuerto.com/",
+      "featured": false,
+      "summary": {
+        "es": "Diseño gráfico y actualización frontend de secciones del sitio web de Central Puerto, empresa argentina de generación de energía eléctrica, junto con el mantenimiento y el soporte del backend.",
+        "en": "Graphic design and front-end update of sections of the website of Central Puerto, an Argentine power generation company, together with back-end maintenance and support."
+      },
+      "scope": [
+        {
+          "es": "Diseño gráfico de secciones del sitio",
+          "en": "Graphic design of website sections"
+        },
+        {
+          "es": "Actualización frontend",
+          "en": "Front-end update"
+        },
+        {
+          "es": "Mantenimiento y soporte backend",
+          "en": "Back-end maintenance and support"
+        }
+      ],
+      "contribution": {
+        "es": "Como Project Manager en Agencia DOMO, coordiné a los equipos de diseño y desarrollo con los stakeholders de Central Puerto, desde la definición de cada sección hasta su publicación y el soporte continuo del sitio.",
+        "en": "As Project Manager at Agencia DOMO, I coordinated the design and development teams with Central Puerto's stakeholders, from defining each section to its launch and the site's ongoing support."
+      },
+      "results": [],
+      "gallery": [
+        {
+          "image": "assets/img/projects/centralpuerto-sitio.webp",
+          "caption": {
+            "es": "Home del sitio",
+            "en": "Website home"
+          },
+          "tall": false
+        }
+      ],
+      "post": ""
+    },
+    {
       "client": "Cirugía JF",
       "title": {
         "es": "Rebranding y rediseño de su e-commerce por su 50 aniversario",
@@ -511,6 +566,61 @@
             "en": "Full website · scroll to view"
           },
           "tall": true
+        }
+      ],
+      "post": ""
+    },
+    {
+      "client": "Lens Chile",
+      "title": {
+        "es": "Mantenimiento y actualización de la presencia digital de la marca",
+        "en": "Ongoing management of the brand's digital presence"
+      },
+      "year": "2019–2021",
+      "region": {
+        "es": "Chile",
+        "en": "Chile"
+      },
+      "category": "ecommerce",
+      "type": {
+        "es": "E-commerce · Redes sociales · Ads",
+        "en": "E-commerce · Social media · Ads"
+      },
+      "color": "#3D0C11",
+      "cover": "assets/img/projects/lens-cover.webp",
+      "link": "https://lens.cl/",
+      "featured": false,
+      "summary": {
+        "es": "Mantenimiento y actualización de la presencia digital de Lens, óptica online de Chile especializada en lentes de sol y ópticos originales de marcas internacionales, abarcando su e-commerce, sus redes sociales y sus campañas de ads.",
+        "en": "Ongoing maintenance and update of the digital presence of Lens, a Chilean online optical store specializing in original sunglasses and eyeglasses from international brands, covering its e-commerce, social media and ad campaigns."
+      },
+      "scope": [
+        {
+          "es": "Mantenimiento y actualización del e-commerce",
+          "en": "E-commerce maintenance and updates"
+        },
+        {
+          "es": "Gestión de redes sociales",
+          "en": "Social media management"
+        },
+        {
+          "es": "Campañas de ads",
+          "en": "Ad campaigns"
+        }
+      ],
+      "contribution": {
+        "es": "Como Project Manager en Agencia Tormenta, coordiné el mantenimiento y la actualización continua del e-commerce, las redes sociales y las campañas de ads de la marca.",
+        "en": "As Project Manager at Agencia Tormenta, I coordinated the ongoing maintenance and updates of the brand's e-commerce, social media and ad campaigns."
+      },
+      "results": [],
+      "gallery": [
+        {
+          "image": "assets/img/projects/lens-sitio.webp",
+          "caption": {
+            "es": "E-commerce de la marca",
+            "en": "Brand e-commerce"
+          },
+          "tall": false
         }
       ],
       "post": ""
@@ -718,7 +828,7 @@
     "en": "Spanish (native) · English (B2)"
   },
   "legal": {
-    "es": "Los proyectos de agencia se realizaron como parte de Agencia DOMO, con equipos multidisciplinarios. Las marcas y logotipos pertenecen a sus respectivos dueños y se muestran solo como referencia de trabajo.",
-    "en": "Agency projects were delivered as part of Agencia DOMO with multidisciplinary teams. Brands and logos belong to their respective owners and are shown for portfolio reference only."
+    "es": "Los proyectos de agencia se realizaron a través de Agencia DOMO y Agencia Tormenta, con equipos multidisciplinarios. Las marcas y logotipos pertenecen a sus respectivos dueños y se muestran solo como referencia de trabajo.",
+    "en": "Agency projects were delivered through Agencia DOMO and Agencia Tormenta with multidisciplinary teams. Brands and logos belong to their respective owners and are shown for portfolio reference only."
   }
 }
