@@ -37,14 +37,14 @@
   },
   "stats": [
     {
-      "value": "8+",
+      "value": "+8",
       "label": {
         "es": "años de experiencia",
         "en": "years of experience"
       }
     },
     {
-      "value": "30+",
+      "value": "+30",
       "label": {
         "es": "proyectos supervisados en simultáneo",
         "en": "projects overseen at once"
