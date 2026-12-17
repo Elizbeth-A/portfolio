@@ -152,6 +152,13 @@
         <div class="card-caption"><strong>${esc(t(p.title))}</strong><span>${esc(p.client)} · ${esc(p.year)}${modeLabel(p) ? " · " + esc(modeLabel(p)) : ""}</span></div>
       </button>`).join("");
     track.scrollLeft = 0;
+    // Arranca centrado en el segundo proyecto (sin espacio vacio a la izquierda)
+    requestAnimationFrame(() => {
+      const list = cards();
+      const start = list.length > 2 ? list[1] : list[0];
+      if (start) track.scrollLeft = start.offsetLeft - (track.clientWidth - start.offsetWidth) / 2;
+      updateActive();
+    });
     track.querySelectorAll(".card").forEach((card) => card.addEventListener("click", (e) => {
       if (track.dataset.moved === "1") { e.preventDefault(); return; }
       if (!card.classList.contains("is-active")) { centerCard(card); return; }
