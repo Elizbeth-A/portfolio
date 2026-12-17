@@ -280,3 +280,14 @@ h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: v
 .cover img { z-index: 0; }
 .cover::before { z-index: 1; }
 .cover > :not(img) { z-index: 2; }
+
+/* ===== IA aplicada ===== */
+.ai-intro { color: var(--muted); max-width: 64ch; margin: 0 0 24px; }
+.ai-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-bottom: 22px; }
+.ai-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.ai-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: var(--surface-2); color: var(--accent); margin-bottom: 14px; }
+.ai-icon svg { width: 22px; height: 22px; }
+.ai-flow { display: inline-block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 10px; }
+.ai-card h3 { font-family: var(--font-name); font-size: 18px; font-weight: 600; letter-spacing: -.01em; text-transform: none; color: var(--text); margin: 0 0 8px; }
+.ai-card p { color: var(--muted); font-size: 14.5px; line-height: 1.55; margin: 0; }
+.ai-tools { padding-bottom: 0; }

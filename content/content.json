@@ -791,6 +791,64 @@
       "post": ""
     }
   ],
+  "ai": {
+    "title": {
+      "es": "IA aplicada a la gestión de proyectos",
+      "en": "AI applied to project management"
+    },
+    "intro": {
+      "es": "Como Project Manager y Product Owner integro Claude y Gemini en mi día a día para automatizar tareas repetitivas y agilizar procesos: menos tiempo en tareas administrativas y más tiempo coordinando al equipo multidisciplinario y a los stakeholders.",
+      "en": "As a Project Manager and Product Owner I use Claude and Gemini every day to automate repetitive tasks and speed up processes: less time on admin work and more time coordinating multidisciplinary teams and stakeholders."
+    },
+    "flows": [
+      {
+        "icon": "mail",
+        "flow": {
+          "es": "Reunión → Minuta → Mail",
+          "en": "Meeting → Minutes → Email"
+        },
+        "title": {
+          "es": "De minuta a mail",
+          "en": "From minutes to email"
+        },
+        "text": {
+          "es": "Convierto las notas de cada reunión en una minuta con decisiones, responsables y próximos pasos, lista para enviar al equipo y a los stakeholders.",
+          "en": "I turn meeting notes into minutes with decisions, owners and next steps, ready to send to the team and stakeholders."
+        }
+      },
+      {
+        "icon": "board",
+        "flow": {
+          "es": "Mail → Asana · Trello · Jira",
+          "en": "Email → Asana · Trello · Jira"
+        },
+        "title": {
+          "es": "De mail a tarjetas de gestión",
+          "en": "From email to task cards"
+        },
+        "text": {
+          "es": "Transformo pedidos y feedback que llegan por mail en tarjetas claras, con descripción, prioridad y responsable, cargadas en el tablero del proyecto.",
+          "en": "I turn requests and feedback received by email into clear cards with description, priority and owner, added to the project board."
+        }
+      },
+      {
+        "icon": "gantt",
+        "flow": {
+          "es": "Propuesta → Gantt",
+          "en": "Proposal → Gantt"
+        },
+        "title": {
+          "es": "De propuesta a cronograma",
+          "en": "From proposal to schedule"
+        },
+        "text": {
+          "es": "Paso el alcance de una propuesta a un diagrama de Gantt con fases, entregables, dependencias e hitos, listo para validar con el cliente.",
+          "en": "I turn a proposal's scope into a Gantt chart with phases, deliverables, dependencies and milestones, ready to validate with the client."
+        }
+      }
+    ],
+    "tools": "Claude, Gemini, Asana, Trello, Jira, Diagramas de Gantt"
+  },
   "certifications": [
     {
       "name": "Business Continuity",

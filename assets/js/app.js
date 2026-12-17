@@ -118,6 +118,7 @@
     renderFeatured();
     renderExperience();
     renderSkills();
+    renderAI();
 
     $("#recogList").innerHTML = (C.recognitions || []).map((r) => `<li>${esc(t(r.text))}<span>${esc(r.years)}</span>${(r.links || []).filter((l) => l.url).length ? `<div class="rlinks">${r.links.filter((l) => l.url).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label || "LinkedIn")} ↗</a>`).join("")}</div>` : ""}</li>`).join("");
     $("#eduList").innerHTML = (C.education || []).map((r) => `<li>${esc(t(r.text))}<span>${esc(r.years)}</span></li>`).join("");
@@ -282,6 +283,27 @@
         body: `<div class="tags">${items.map((s) => `<span class="tag">${esc(s)}</span>`).join("")}</div>`
       };
     }, true);
+  }
+
+  /* ---------- IA aplicada (sección destacada) ---------- */
+  function renderAI() {
+    const A = C.ai, sec = $("#ai");
+    if (!sec) return;
+    if (!A || !(A.flows || []).length) { sec.hidden = true; return; }
+    sec.hidden = false;
+    $("#aiTitle").textContent = t(A.title);
+    $("#aiIntro").textContent = t(A.intro);
+    const ICONS = {
+      mail: '<path d="M3.5 6.5h17v11h-17z"/><path d="m3.5 7.5 8.5 6 8.5-6"/>',
+      board: '<rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="7" rx="1.5"/>',
+      gantt: '<path d="M3 4v16h18"/><rect x="6" y="6" width="7" height="3" rx="1"/><rect x="10" y="11" width="9" height="3" rx="1"/><rect x="8" y="16" width="6" height="2.5" rx="1"/>'
+    };
+    const icon = (k) => ICONS[k] ? '<span class="ai-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + ICONS[k] + '</svg></span>' : "";
+    $("#aiGrid").innerHTML = A.flows.map((f) =>
+      '<div class="ai-card">' + icon(f.icon) + '<span class="ai-flow">' + esc(t(f.flow)) + '</span><h3>' + esc(t(f.title)) + '</h3><p>' + esc(t(f.text)) + '</p></div>'
+    ).join("");
+    $("#aiTools").innerHTML = String(A.tools || "").split(",").map((s) => s.trim()).filter(Boolean)
+      .map((s) => '<span class="tag">' + esc(s) + '</span>').join("");
   }
 
   /* ---------- Case modal ---------- */
