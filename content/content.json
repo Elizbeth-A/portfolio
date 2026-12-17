@@ -39,8 +39,15 @@
     {
       "value": "+8",
       "label": {
-        "es": "años de experiencia",
-        "en": "years of experience"
+        "es": "años de experiencia en gestión de proyectos",
+        "en": "years of project management experience"
+      }
+    },
+    {
+      "value": "+10",
+      "label": {
+        "es": "años de experiencia en estrategia de marketing digital",
+        "en": "years of digital marketing strategy experience"
       }
     },
     {
