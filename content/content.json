@@ -60,8 +60,8 @@
     {
       "value": "6 → 9",
       "label": {
-        "es": "satisfacción de clientes",
-        "en": "client satisfaction score"
+        "es": "puntos incrementados en la satisfacción de clientes",
+        "en": "points gained in client satisfaction"
       }
     }
   ],

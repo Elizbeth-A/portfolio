@@ -233,14 +233,14 @@
     $("#featBtn").addEventListener("click", () => openCase(i));
   }
 
-  function accordion(list, items, build) {
+  function accordion(list, items, build, openAll) {
     list.innerHTML = "";
     items.forEach((it, idx) => {
-      const li = el("li", "acc-item");
+      const li = el("li", "acc-item" + (openAll ? " open" : ""));
       const id = list.id + "-p" + idx;
       const { title, side, body } = build(it);
       li.innerHTML = `
-        <button class="acc-btn" type="button" aria-expanded="false" aria-controls="${id}">
+        <button class="acc-btn" type="button" aria-expanded="${openAll ? 'true' : 'false'}" aria-controls="${id}">
           <span class="acc-title">${title}</span><span class="acc-side">${side || ""}</span><span class="acc-icon" aria-hidden="true"></span>
         </button>
         <div class="acc-panel" id="${id}"><div class="acc-inner">${body}</div></div>`;
@@ -269,7 +269,7 @@
         side: items.length + "",
         body: `<div class="tags">${items.map((s) => `<span class="tag">${esc(s)}</span>`).join("")}</div>`
       };
-    });
+    }, true);
   }
 
   /* ---------- Case modal ---------- */
