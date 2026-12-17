@@ -183,7 +183,12 @@
     const list = cards(); if (!list.length) { $("#counter").textContent = ""; return; }
     const a = activeIndex();
     list.forEach((c, i) => c.classList.toggle("is-active", i === a));
-    $("#counter").textContent = `${String(a + 1).padStart(2, "0")} / ${String(list.length).padStart(2, "0")}`;
+    const box = $("#counter");
+    if (box.childElementCount !== list.length) {
+      box.innerHTML = list.map((_, i) => `<button type="button" class="dot" aria-label="${i + 1} / ${list.length}"></button>`).join("");
+      [...box.children].forEach((d, i) => d.addEventListener("click", () => centerCard(cards()[i])));
+    }
+    [...box.children].forEach((d, i) => { d.classList.toggle("on", i === a); d.setAttribute("aria-current", i === a ? "true" : "false"); });
   }
   function step(dir) {
     const list = cards(); if (!list.length) return;

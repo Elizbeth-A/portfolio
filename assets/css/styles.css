@@ -151,7 +151,10 @@ h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: v
 .carousel-ui { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 6px; }
 .arrow { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--text); cursor: pointer; font-size: 16px; transition: border-color .2s; }
 .arrow:hover { border-color: var(--text); }
-.counter { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 52px; text-align: center; }
+.counter { display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 52px; }
+.counter .dot { width: 6px; height: 6px; padding: 0; border: 0; border-radius: 999px; background: var(--muted); opacity: .45; cursor: pointer; transition: width .3s ease, opacity .3s ease, background .3s ease; }
+.counter .dot:hover { opacity: .8; }
+.counter .dot.on { width: 18px; background: var(--text); opacity: 1; }
 .hint { text-align: center; font-size: 12px; color: var(--muted); margin: 10px 0 0; }
 
 /* ===== Featured ===== */
