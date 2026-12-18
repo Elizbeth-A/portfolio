@@ -312,7 +312,7 @@ body { overflow-x: clip; }
 /* ===== Banner antes de Experiencia (siempre en negro, foto en blanco y negro) ===== */
 .exp-banner { --band: #111113; position: relative; isolation: isolate; min-height: 460px; margin: 72px 0 16px; display: flex; align-items: center; justify-content: flex-end; background: var(--band); box-shadow: 0 0 0 100vmax var(--band); clip-path: inset(0 -100vmax); color: #EDEAE4; }
 .exp-banner::before, .exp-banner::after { content: ""; position: absolute; top: 0; bottom: 0; left: calc((100% - 100vw) / 2); right: 40%; z-index: -1; pointer-events: none; }
-.exp-banner::before { background: url("../img/elizbeth____.jpeg") 50% 26% / cover no-repeat; filter: grayscale(1) contrast(1.08); }
+.exp-banner::before { background: url("../img/Gemini_Generated_Image_bdbadb2c6da2eb9f.jpeg") 50% 26% / cover no-repeat; filter: grayscale(1) contrast(1.08); }
 .exp-banner::after { background: linear-gradient(270deg, var(--band) 0%, color-mix(in srgb, var(--band) 55%, transparent) 22%, transparent 55%); }
 .exp-banner-text { position: relative; max-width: 340px; }
 .exp-banner-kicker { margin: 0 0 10px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #9C978F; }
