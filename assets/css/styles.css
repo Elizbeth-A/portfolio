@@ -292,3 +292,19 @@ h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: v
 .ai-card h3 { font-family: var(--font-name); font-size: 18px; font-weight: 600; letter-spacing: -.01em; text-transform: none; color: var(--text); margin: 0 0 8px; }
 .ai-card p { color: var(--muted); font-size: 14.5px; line-height: 1.55; margin: 0; }
 .ai-tools { padding-bottom: 0; }
+
+/* ===== Banner del encabezado (foto en blanco y negro) ===== */
+body { overflow-x: clip; }
+.hero { position: relative; isolation: isolate; min-height: 520px; padding: 96px 0 72px; }
+.hero-photo { display: none; }
+.hero-text { position: relative; max-width: 480px; }
+.hero::before, .hero::after { content: ""; position: absolute; top: 0; bottom: 0; left: 44%; right: calc((100% - 100vw) / 2); z-index: -1; pointer-events: none; }
+.hero::before { background: url("../img/Gemini_Generated_Image_nc7kgjnc7kgjnc7k.jpeg") 50% 22% / cover no-repeat; filter: grayscale(1) contrast(1.05); }
+.hero::after { background: linear-gradient(90deg, var(--bg) 0%, color-mix(in srgb, var(--bg) 55%, transparent) 22%, transparent 55%), linear-gradient(0deg, var(--bg) 0%, transparent 18%); }
+@media (max-width: 720px) {
+  .hero { min-height: 0; padding: 300px 0 32px; }
+  .hero-text { max-width: none; }
+  .hero::before, .hero::after { left: calc((100% - 100vw) / 2); bottom: auto; height: 380px; }
+  .hero::before { background-position: 50% 18%; }
+  .hero::after { background: linear-gradient(0deg, var(--bg) 0%, transparent 45%); }
+}
