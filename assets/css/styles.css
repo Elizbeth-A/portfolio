@@ -308,3 +308,20 @@ body { overflow-x: clip; }
   .hero::before { background-position: 50% 18%; }
   .hero::after { background: linear-gradient(0deg, var(--bg) 0%, transparent 45%); }
 }
+
+/* ===== Banner antes de Experiencia (siempre en negro, foto en blanco y negro) ===== */
+.exp-banner { --band: #111113; position: relative; isolation: isolate; min-height: 460px; margin: 72px 0 16px; display: flex; align-items: center; justify-content: flex-end; background: var(--band); box-shadow: 0 0 0 100vmax var(--band); clip-path: inset(0 -100vmax); color: #EDEAE4; }
+.exp-banner::before, .exp-banner::after { content: ""; position: absolute; top: 0; bottom: 0; left: calc((100% - 100vw) / 2); right: 40%; z-index: -1; pointer-events: none; }
+.exp-banner::before { background: url("../img/elizbeth____.jpeg") 50% 26% / cover no-repeat; filter: grayscale(1) contrast(1.08); }
+.exp-banner::after { background: linear-gradient(270deg, var(--band) 0%, color-mix(in srgb, var(--band) 55%, transparent) 22%, transparent 55%); }
+.exp-banner-text { position: relative; max-width: 340px; }
+.exp-banner-kicker { margin: 0 0 10px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #9C978F; }
+.exp-banner-big { margin: 0; font-family: var(--font-name); font-weight: 600; font-size: clamp(56px, 8vw, 88px); line-height: 1; letter-spacing: -.03em; }
+.exp-banner-big span { font-size: .42em; letter-spacing: -.01em; }
+.exp-banner-sub { margin: 14px 0 0; font-family: var(--font-lead); font-size: 20px; line-height: 1.4; }
+@media (max-width: 720px) {
+  .exp-banner { min-height: 0; display: block; padding: 320px 0 36px; margin-top: 48px; }
+  .exp-banner::before, .exp-banner::after { right: calc((100% - 100vw) / 2); bottom: auto; height: 360px; }
+  .exp-banner::after { background: linear-gradient(0deg, var(--band) 0%, transparent 45%); }
+  .exp-banner-text { max-width: none; }
+}
