@@ -8,7 +8,7 @@
     es: {
       nav_work: "Trabajos", nav_exp: "Experiencia", nav_contact: "Contacto",
       cta_work: "Ver trabajos", cta_talk: "Hablemos",
-      h_work: "Trabajos seleccionados", h_exp: "Experiencia", h_skills: "Habilidades",
+      h_work: "Trabajos seleccionados", bn_kicker: "Trayectoria", bn_years: "años", bn_sub: "liderando proyectos digitales para marcas internacionales", h_exp: "Experiencia", h_skills: "Habilidades",
       h_cred: "Formación y reconocimientos", h_recog: "Reconocimientos", h_edu: "Educación",
       h_lang: "Idiomas", h_certs: "Certificaciones",
       hint: "Arrastra o usa las flechas · Toca una portada para ver el caso",
@@ -25,7 +25,7 @@
     en: {
       nav_work: "Work", nav_exp: "Experience", nav_contact: "Contact",
       cta_work: "See work", cta_talk: "Let's talk",
-      h_work: "Selected work", h_exp: "Experience", h_skills: "Skills",
+      h_work: "Selected work", bn_kicker: "Track record", bn_years: "years", bn_sub: "leading digital projects for international brands", h_exp: "Experience", h_skills: "Skills",
       h_cred: "Education & recognition", h_recog: "Recognition", h_edu: "Education",
       h_lang: "Languages", h_certs: "Certifications",
       hint: "Drag or use the arrows · Tap a cover to open the case",
