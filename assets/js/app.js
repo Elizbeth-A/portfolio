@@ -9,7 +9,7 @@
       nav_work: "Trabajos", nav_exp: "Experiencia", nav_contact: "Contacto",
       cta_work: "Ver trabajos", cta_talk: "Hablemos",
       h_work: "Trabajos seleccionados", bn_kicker: "Trayectoria", bn_years: "años", bn_sub: "liderando proyectos digitales para marcas internacionales", h_exp: "Experiencia", h_skills: "Habilidades",
-      h_cred: "Formación y reconocimientos", h_recog: "Reconocimientos", h_edu: "Educación",
+      h_cred: "Formación y certificaciones", h_recog: "Reconocimientos", h_edu: "Educación",
       h_lang: "Idiomas", h_certs: "Certificaciones",
       hint: "Arrastra o usa las flechas · Toca una portada para ver el caso",
       contact_eyebrow: "Contacto", contact_title: "¿Hacemos algo juntos?",
@@ -26,7 +26,7 @@
       nav_work: "Work", nav_exp: "Experience", nav_contact: "Contact",
       cta_work: "See work", cta_talk: "Let's talk",
       h_work: "Selected work", bn_kicker: "Track record", bn_years: "years", bn_sub: "leading digital projects for international brands", h_exp: "Experience", h_skills: "Skills",
-      h_cred: "Education & recognition", h_recog: "Recognition", h_edu: "Education",
+      h_cred: "Education & certifications", h_recog: "Recognition", h_edu: "Education",
       h_lang: "Languages", h_certs: "Certifications",
       hint: "Drag or use the arrows · Tap a cover to open the case",
       contact_eyebrow: "Contact", contact_title: "Shall we work together?",
@@ -120,7 +120,15 @@
     renderSkills();
     renderAI();
 
-    $("#recogList").innerHTML = (C.recognitions || []).map((r) => `<li>${esc(t(r.text))}<span>${esc(r.years)}</span>${(r.links || []).filter((l) => l.url).length ? `<div class="rlinks">${r.links.filter((l) => l.url).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label || "LinkedIn")} ↗</a>`).join("")}</div>` : ""}</li>`).join("");
+    $("#recogList").innerHTML = (C.recognitions || []).map((r) => {
+      const full = t(r.text); const cut = full.indexOf(" · ");
+      const title = cut > -1 ? full.slice(0, cut) : full;
+      const org = t(r.org) || (cut > -1 ? full.slice(cut + 3) : "");
+      const ini = (org || title).split(/\s+/).filter((w) => /^[A-ZÁÉÍÓÚÑ]/.test(w)).slice(0, 2).map((w) => w[0]).join("") || "★";
+      const logo = r.logo ? `<img src="${esc(r.logo)}" alt="${esc(org)}" loading="lazy">` : `<span aria-hidden="true">${esc(ini)}</span>`;
+      const links = (r.links || []).filter((l) => l.url);
+      return `<li class="recog-card"><div class="recog-top"><div class="recog-logo">${logo}</div><span class="recog-years">${esc(r.years)}</span></div><h3>${esc(title)}</h3>${org ? `<p class="recog-org">${esc(org)}</p>` : ""}${links.length ? `<div class="rlinks">${links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label || "LinkedIn")} ↗</a>`).join("")}</div>` : ""}</li>`;
+    }).join("");
     $("#eduList").innerHTML = (C.education || []).map((r) => `<li>${esc(t(r.text))}<span>${esc(r.years)}</span></li>`).join("");
     if ($("#languages")) $("#languages").textContent = t(C.languages);
     $("#certList").innerHTML = (C.certifications || []).map((c) => `<li><div>${esc(c.name)}<br><span>${esc(c.issuer)}</span></div><span>${esc(c.year)}</span></li>`).join("");
