@@ -122,7 +122,7 @@
 
     $("#recogList").innerHTML = (C.recognitions || []).map((r) => `<li>${esc(t(r.text))}<span>${esc(r.years)}</span>${(r.links || []).filter((l) => l.url).length ? `<div class="rlinks">${r.links.filter((l) => l.url).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label || "LinkedIn")} ↗</a>`).join("")}</div>` : ""}</li>`).join("");
     $("#eduList").innerHTML = (C.education || []).map((r) => `<li>${esc(t(r.text))}<span>${esc(r.years)}</span></li>`).join("");
-    $("#languages").textContent = t(C.languages);
+    if ($("#languages")) $("#languages").textContent = t(C.languages);
     $("#certList").innerHTML = (C.certifications || []).map((c) => `<li><div>${esc(c.name)}<br><span>${esc(c.issuer)}</span></div><span>${esc(c.year)}</span></li>`).join("");
 
     const ct = $("#contact");
