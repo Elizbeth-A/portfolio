@@ -325,3 +325,36 @@ body { overflow-x: clip; }
   .exp-banner::after { background: linear-gradient(0deg, var(--band) 0%, transparent 45%); }
   .exp-banner-text { max-width: none; }
 }
+
+/* ===== Reconocimientos destacados (cards con logo) ===== */
+.recog-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.recog-card { display: flex; flex-direction: column; gap: 10px; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); transition: border-color .2s, transform .2s var(--ease); }
+.recog-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.recog-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 6px; }
+.recog-logo { width: 64px; height: 64px; border-radius: 12px; background: #FFFFFF; border: 1px solid var(--line); box-sizing: border-box; display: grid; place-items: center; overflow: hidden; flex: none; }
+.recog-logo img { width: 100%; height: 100%; object-fit: contain; padding: 8px; box-sizing: border-box; }
+.recog-logo span { font: 600 20px var(--font-name); color: #1B1B1E; letter-spacing: -.02em; }
+.recog-years { font-size: 12px; color: var(--muted); white-space: nowrap; padding-top: 4px; }
+.recog-card h3 { margin: 0; font: 600 17px/1.35 var(--font-name); letter-spacing: -.01em; text-transform: none; color: var(--text); }
+.recog-org { margin: 0; font-size: 14px; color: var(--muted); }
+.recog-card .rlinks { margin-top: auto; padding-top: 6px; }
+@media (max-width: 860px) { .recog-grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .recog-card, .recog-card:hover { transition: none; transform: none; } }
+.recog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.recog-years { color: var(--accent); font-weight: 600; }
+.recog-card:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr auto; column-gap: 22px; align-items: start; padding: 28px; background: color-mix(in srgb, var(--accent) 9%, var(--surface)); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.recog-card:first-child .recog-top { display: contents; }
+.recog-card:first-child .recog-logo { grid-row: 1 / span 3; width: 84px; height: 84px; }
+.recog-card:first-child .recog-years { grid-column: 3; grid-row: 1; }
+.recog-card:first-child h3 { grid-column: 2; grid-row: 1; font-size: 22px; }
+.recog-card:first-child .recog-org { grid-column: 2; }
+.recog-card:first-child .rlinks { grid-column: 2; margin-top: 4px; }
+.recog-card .rlinks a:hover { color: var(--accent); }
+.recog-card:first-child .rlinks a { border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); }
+@media (max-width: 860px) {
+  .recog-grid { grid-template-columns: 1fr; }
+  .recog-card:first-child { display: flex; align-items: stretch; padding: 22px; }
+  .recog-card:first-child .recog-top { display: flex; }
+  .recog-card:first-child .recog-logo { width: 64px; height: 64px; }
+  .recog-card:first-child h3 { font-size: 17px; }
+}
