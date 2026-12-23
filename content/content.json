@@ -905,7 +905,7 @@
   ],
   "recognitions": [
     {
-      "years": "2023 — 2026",
+      "logo": "assets/img/AAM-1.png", "years": "2023 — 2026",
       "text": {
         "es": "Jurado de los Premios Mercurio · Asociación Argentina de Marketing",
         "en": "Judge, Mercurio Awards · Argentine Marketing Association"
@@ -930,7 +930,7 @@
       ]
     },
     {
-      "years": "2024",
+      "logo": "assets/img/cropped-download.png", "years": "2024",
       "text": {
         "es": "Equipo voluntario de producción · Media Party Buenos Aires",
         "en": "Volunteer production team · Media Party Buenos Aires"
@@ -943,7 +943,7 @@
       ]
     },
     {
-      "years": "2022",
+      "logo": "assets/img/domo_solutions_srl_logo.jfif", "org": {"es": "Agencia DOMO", "en": "DOMO Agency"}, "years": "2022",
       "text": {
         "es": "Ponente en la conferencia de Marketing Omnicanal para AstraZeneca Cono Sur",
         "en": "Speaker at the Omnichannel Marketing conference for AstraZeneca Southern Cone"
